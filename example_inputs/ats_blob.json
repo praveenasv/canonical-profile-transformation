@@ -1,0 +1,34 @@
+{
+  "candidate_full_name": "Kathirvel Subramanian",
+  "contact_info": {
+    "emails": ["kathir@example.com", "kathir.s@gmail.com"],
+    "tele_num": "+1 (123) 456-7890"
+  },
+  "location_details": {
+    "city_name": "San Francisco",
+    "region_name": "CA",
+    "country_name": "United States"
+  },
+  "links_portfolio": {
+    "linkedin": "https://linkedin.com/in/kathirvel",
+    "github": "https://github.com/kathirvel123"
+  },
+  "job_history": [
+    {
+      "employer": "Google",
+      "role": "Senior Software Engineer",
+      "start_date": "Jan 2020",
+      "end_date": "Present",
+      "desc": "Built large-scale cloud services and distributed engines using Python and Go."
+    }
+  ],
+  "skills": ["Python", "Go", "Kubernetes", "Docker", "LangChain", "LangGraph"],
+  "education_background": [
+    {
+      "school": "Stanford University",
+      "degree": "Master of Science",
+      "major": "Computer Science",
+      "end_year": "2019"
+    }
+  ]
+}

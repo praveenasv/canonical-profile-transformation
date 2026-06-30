@@ -1,0 +1,16 @@
+Candidate: Kathirvel Subramanian
+Email: kathir@example.com | Phone: +1 (123) 456-7890
+LinkedIn: https://linkedin.com/in/kathirvel
+GitHub: https://github.com/kathirvel
+
+Profile Summary:
+Kathirvel is a senior full-stack and cloud engineer with 7 years of experience. Currently at Google 
+working on distributed systems. Previously worked at Amazon Web Services on serverless platforms.
+
+Technical skills: Python, Go, Kubernetes, Docker, AWS, GCP, Terraform, PostgreSQL, Redis, React.
+
+Education:
+- MS Computer Science, Stanford University, 2019
+- B.Tech Computer Science, IIT Madras, 2017
+
+Looking for: Staff Engineer or Principal Engineer roles in distributed systems.

@@ -1,0 +1,19 @@
+{
+  "include": [
+    "candidate_id",
+    "full_name",
+    "primary_email",
+    "primary_phone",
+    "country_code",
+    "overall_confidence",
+    "skills"
+  ],
+  "mappings": {
+    "emails[0]": "primary_email",
+    "phones[0]": "primary_phone",
+    "location.country": "country_code"
+  },
+  "show_provenance": false,
+  "show_overall_confidence": true,
+  "on_missing": "null"
+}
